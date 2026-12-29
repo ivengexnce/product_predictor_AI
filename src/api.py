@@ -107,8 +107,17 @@ class InventoryCheckResponse(BaseModel):
 
 # ================= Endpoints =================
 
+def _ensure_forecaster_loaded():
+    global forecaster
+    if forecaster is None and os.path.exists(os.path.join(MODEL_DIR, "demand_model.joblib")):
+        try:
+            forecaster = DemandForecaster.load(MODEL_DIR)
+        except Exception:
+            pass
+
 @app.get("/health", tags=["System"])
 def health_check():
+    _ensure_forecaster_loaded()
     return {
         "status": "online",
         "model_loaded": forecaster is not None,
