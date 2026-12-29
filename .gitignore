@@ -27,4 +27,8 @@ build/
 Thumbs.db
 .vscode/
 .idea/
+# Data & caches
+data/
+.pytest_cache/
 *.log
+
