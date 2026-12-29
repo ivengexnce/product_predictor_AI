@@ -1,0 +1,30 @@
+# Smart Demand Forecasting AI - Dependencies
+
+# Data Manipulation & Analysis
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+
+# Machine Learning & Time Series
+scikit-learn>=1.4.0
+xgboost>=2.0.3
+lightgbm>=4.3.0
+statsmodels>=0.14.1
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# API & Serving
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.0
+
+# Utilities & Config
+python-dotenv>=1.0.1
+tqdm>=4.66.0
+joblib>=1.3.2
+
+# Testing & Quality Assurance
+pytest>=8.0.0
+pytest-cov>=4.1.0

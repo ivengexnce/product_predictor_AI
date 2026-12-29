@@ -1,0 +1,37 @@
+{
+  "model_type": "lightgbm",
+  "use_log_transform": true,
+  "feature_names": [
+    "avg_unit_price",
+    "transaction_count",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "quarter",
+    "week_of_year",
+    "is_weekend",
+    "days_to_christmas",
+    "is_christmas_rush",
+    "is_boxing_week",
+    "is_black_friday_season",
+    "is_valentines_rush",
+    "is_q4_peak",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_std_7",
+    "rolling_mean_14",
+    "rolling_std_14",
+    "rolling_mean_30",
+    "rolling_std_30"
+  ],
+  "metrics": {
+    "MAE": 107.443,
+    "RMSE": 1922.449,
+    "WAPE": 0.7511,
+    "Bias": -0.6424
+  }
+}

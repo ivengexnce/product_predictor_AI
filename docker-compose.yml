@@ -1,0 +1,12 @@
+services:
+  forecast-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: product_demand_predictor
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+

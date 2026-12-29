@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: product-demand-predictor-ai
+    env: docker
+    region: oregon
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: ENVIRONMENT
+        value: production
